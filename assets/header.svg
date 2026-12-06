@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="160" viewBox="0 0 880 160" role="img" aria-label="Saksham Anand. Incident Response and Threat Intelligence.">
+  <style>
+    .ink    { fill: #1f2328; }
+    .accent { fill: #2f8a63; }
+    .chipbg { fill: #e6f4ec; }
+    .chiptx { fill: #2b6f50; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    @media (prefers-color-scheme: dark) {
+      .ink    { fill: #e6edf3; }
+      .accent { fill: #8fd4b0; }
+      .chipbg { fill: #15291f; }
+      .chiptx { fill: #9fdcbc; }
+    }
+  </style>
+
+  <text x="40" y="50" class="mono accent" font-size="14" letter-spacing="2.5">@SakshamInABox</text>
+  <text x="40" y="98" class="sans ink" font-size="40" font-weight="600" letter-spacing="-0.4">Saksham Anand</text>
+
+  <rect class="chipbg" x="40" y="116" width="168" height="30" rx="15"/>
+  <text x="124" y="136" class="sans chiptx" font-size="14" font-weight="500" text-anchor="middle">Incident Response</text>
+  <rect class="chipbg" x="218" y="116" width="186" height="30" rx="15"/>
+  <text x="311" y="136" class="sans chiptx" font-size="14" font-weight="500" text-anchor="middle">Threat Intelligence</text>
+</svg>

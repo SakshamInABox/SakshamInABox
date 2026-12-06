@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="196" viewBox="0 0 1000 196" role="img" aria-label="xxd about_me.bin: nothing to see here, but thanks!">
+  <style>
+    .ink    { fill: #1f2328; }
+    .soft   { fill: #59636e; }
+    .faint  { fill: #b3bac1; }
+    .accent { fill: #2f8a63; }
+    @media (prefers-color-scheme: dark) {
+      .ink    { fill: #e6edf3; }
+      .soft   { fill: #9198a1; }
+      .faint  { fill: #3d444d; }
+      .accent { fill: #8fd4b0; }
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 18px; white-space: pre; }
+
+    .all   { animation: fadeAll 10s linear infinite; }
+    .caret { animation: caret 10s linear infinite, win0 10s step-end infinite; }
+    .r1    { animation: show24 10s step-end infinite; }
+    .r2    { animation: show28 10s step-end infinite; }
+    .r3    { animation: show32 10s step-end infinite; }
+    .hl    { animation: reveal 10s step-end infinite; }
+    .fin   { animation: show44 10s step-end infinite; }
+    .blink { animation: blink 1.2s step-end infinite; }
+
+    /* one character at a time, no background needed */
+    .c0  { animation: c0  10s step-end infinite; }  @keyframes c0  { 0% { opacity: 0; } 5.8%  { opacity: 1; } 100% { opacity: 1; } }
+    .c1  { animation: c1  10s step-end infinite; }  @keyframes c1  { 0% { opacity: 0; } 6.6%  { opacity: 1; } 100% { opacity: 1; } }
+    .c2  { animation: c2  10s step-end infinite; }  @keyframes c2  { 0% { opacity: 0; } 7.4%  { opacity: 1; } 100% { opacity: 1; } }
+    .c4  { animation: c4  10s step-end infinite; }  @keyframes c4  { 0% { opacity: 0; } 9%    { opacity: 1; } 100% { opacity: 1; } }
+    .c5  { animation: c5  10s step-end infinite; }  @keyframes c5  { 0% { opacity: 0; } 9.8%  { opacity: 1; } 100% { opacity: 1; } }
+    .c6  { animation: c6  10s step-end infinite; }  @keyframes c6  { 0% { opacity: 0; } 10.6% { opacity: 1; } 100% { opacity: 1; } }
+    .c7  { animation: c7  10s step-end infinite; }  @keyframes c7  { 0% { opacity: 0; } 11.4% { opacity: 1; } 100% { opacity: 1; } }
+    .c8  { animation: c8  10s step-end infinite; }  @keyframes c8  { 0% { opacity: 0; } 12.2% { opacity: 1; } 100% { opacity: 1; } }
+    .c9  { animation: c9  10s step-end infinite; }  @keyframes c9  { 0% { opacity: 0; } 13%   { opacity: 1; } 100% { opacity: 1; } }
+    .c10 { animation: c10 10s step-end infinite; }  @keyframes c10 { 0% { opacity: 0; } 13.8% { opacity: 1; } 100% { opacity: 1; } }
+    .c11 { animation: c11 10s step-end infinite; }  @keyframes c11 { 0% { opacity: 0; } 14.6% { opacity: 1; } 100% { opacity: 1; } }
+    .c12 { animation: c12 10s step-end infinite; }  @keyframes c12 { 0% { opacity: 0; } 15.4% { opacity: 1; } 100% { opacity: 1; } }
+    .c13 { animation: c13 10s step-end infinite; }  @keyframes c13 { 0% { opacity: 0; } 16.2% { opacity: 1; } 100% { opacity: 1; } }
+    .c14 { animation: c14 10s step-end infinite; }  @keyframes c14 { 0% { opacity: 0; } 17%   { opacity: 1; } 100% { opacity: 1; } }
+    .c15 { animation: c15 10s step-end infinite; }  @keyframes c15 { 0% { opacity: 0; } 17.8% { opacity: 1; } 100% { opacity: 1; } }
+
+    @keyframes caret {
+      0%   { transform: translateX(0); }
+      5%   { transform: translateX(0); animation-timing-function: steps(16, end); }
+      17.8% { transform: translateX(172.8px); }
+      100% { transform: translateX(172.8px); }
+    }
+    @keyframes win0    { 0% { opacity: 1; } 21% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes show24  { 0% { opacity: 0; } 24% { opacity: 1; } 100% { opacity: 1; } }
+    @keyframes show28  { 0% { opacity: 0; } 28% { opacity: 1; } 100% { opacity: 1; } }
+    @keyframes show32  { 0% { opacity: 0; } 32% { opacity: 1; } 100% { opacity: 1; } }
+    @keyframes show44  { 0% { opacity: 0; } 44% { opacity: 1; } 100% { opacity: 1; } }
+    @keyframes reveal  { 0% { opacity: 0.4; } 40% { opacity: 1; } 100% { opacity: 1; } }
+    @keyframes fadeAll { 0% { opacity: 1; } 94% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes blink   { 0% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+
+  <g class="all">
+    <text x="40" y="40" class="mono accent" textLength="151.2" lengthAdjust="spacingAndGlyphs">saksham@box:~$</text>
+    <g class="mono ink">
+      <text class="c0"  x="202"   y="40">x</text>
+      <text class="c1"  x="212.8" y="40">x</text>
+      <text class="c2"  x="223.6" y="40">d</text>
+      <text class="c4"  x="245.2" y="40">a</text>
+      <text class="c5"  x="256"   y="40">b</text>
+      <text class="c6"  x="266.8" y="40">o</text>
+      <text class="c7"  x="277.6" y="40">u</text>
+      <text class="c8"  x="288.4" y="40">t</text>
+      <text class="c9"  x="299.2" y="40">_</text>
+      <text class="c10" x="310"   y="40">m</text>
+      <text class="c11" x="320.8" y="40">e</text>
+      <text class="c12" x="331.6" y="40">.</text>
+      <text class="c13" x="342.4" y="40">b</text>
+      <text class="c14" x="353.2" y="40">i</text>
+      <text class="c15" x="364"   y="40">n</text>
+    </g>
+    <rect class="accent caret" x="202" y="24" width="10.8" height="19"/>
+
+    <g class="r1">
+      <text x="40" y="72" class="mono faint">00000000:</text>
+      <text x="148" y="72" class="mono soft" textLength="421.2" lengthAdjust="spacingAndGlyphs">6e6f 7468 696e 6720 746f 2073 6565 2068</text>
+      <text x="590.8" y="72" class="mono accent hl" textLength="172.8" lengthAdjust="spacingAndGlyphs">nothing to see h</text>
+    </g>
+    <g class="r2">
+      <text x="40" y="104" class="mono faint">00000010:</text>
+      <text x="148" y="104" class="mono soft" textLength="421.2" lengthAdjust="spacingAndGlyphs">6572 652c 2062 7574 2074 6861 6e6b 7321</text>
+      <text x="590.8" y="104" class="mono accent hl" textLength="172.8" lengthAdjust="spacingAndGlyphs">ere, but thanks!</text>
+    </g>
+    <g class="r3">
+      <text x="40" y="136" class="mono faint">00000020:</text>
+      <text x="148" y="136" class="mono faint" textLength="421.2" lengthAdjust="spacingAndGlyphs">0000 0000 0000 0000 0000 0000 0000 0000</text>
+      <text x="590.8" y="136" class="mono faint" textLength="172.8" lengthAdjust="spacingAndGlyphs">................</text>
+    </g>
+
+    <g class="fin">
+      <text x="40" y="168" class="mono accent" textLength="151.2" lengthAdjust="spacingAndGlyphs">saksham@box:~$</text>
+      <rect class="accent blink" x="202" y="152" width="10.8" height="19"/>
+    </g>
+  </g>
+</svg>
